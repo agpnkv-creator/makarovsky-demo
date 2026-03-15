@@ -1,0 +1,36 @@
+/* ===== COOKIE BANNER ===== */
+.cookie-banner {
+  position: fixed; bottom: 0; left: 0; width: 100%; z-index: 9999;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+  padding: 20px var(--gutter);
+  display: none;
+}
+.cookie-banner.show { display: block; }
+.cookie-inner {
+  max-width: var(--container); margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  flex-wrap: wrap;
+}
+.cookie-text { font-size: 14px; font-weight: 300; color: var(--text-secondary); flex: 1; min-width: 200px; }
+.cookie-text a { color: var(--accent); text-decoration: underline; }
+.cookie-actions { display: flex; gap: 12px; }
+.cookie-accept {
+  padding: 10px 24px;
+  background: var(--accent); color: var(--bg-primary);
+  font-family: var(--font-heading); font-size: 14px; letter-spacing: 1px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background var(--transition);
+}
+.cookie-accept:hover { background: var(--accent-hover); }
+.cookie-decline {
+  padding: 10px 24px;
+  background: transparent; color: var(--text-secondary);
+  border: 1px solid var(--border);
+  font-family: var(--font-heading); font-size: 14px; letter-spacing: 1px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color var(--transition), color var(--transition);
+}
+.cookie-decline:hover { border-color: var(--accent); color: var(--text-primary); }

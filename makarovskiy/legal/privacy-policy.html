@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Политика конфиденциальности — MAKAROVSKY</title>
+  <meta name="description" content="Политика конфиденциальности барбершопа MAKAROVSKY. Демо-документ для портфолио студии КОДО.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===== DESIGN TOKENS ===== */
+:root {
+  --bg-primary: #0D0D0D;
+  --bg-secondary: #161616;
+  --bg-card: #1C1C1C;
+  --accent: #C9A84C;
+  --accent-hover: #E8C56D;
+  --accent-glow: rgba(201, 168, 76, 0.12);
+  --text-primary: #F0EDE8;
+  --text-secondary: #888580;
+  --text-muted: #555250;
+  --border: rgba(201, 168, 76, 0.15);
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --h2: clamp(36px, 5vw, 56px);
+  --h3: clamp(20px, 2.5vw, 28px);
+  --body: 16px;
+  --small: 13px;
+  --container: 860px;
+  --gutter: clamp(20px, 5vw, 80px);
+  --radius: 4px;
+  --radius-card: 8px;
+  --transition: 0.3s ease;
+}
+
+/* ===== RESET ===== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  font-size: var(--body);
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--accent-hover); }
+
+/* ===== DEMO BANNER ===== */
+.demo-banner {
+  background: var(--accent);
+  color: var(--bg-primary);
+  text-align: center;
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+/* ===== HEADER BAR ===== */
+.legal-header {
+  background: rgba(13, 13, 13, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 var(--gutter);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.legal-header-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  letter-spacing: 4px;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.back-link {
+  font-size: var(--small);
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.back-link:hover { color: var(--text-primary); text-decoration: none; }
+.back-link svg {
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+  margin-right: 6px;
+  stroke: currentColor;
+}
+
+/* ===== CONTENT ===== */
+.legal-content {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 60px var(--gutter) 100px;
+}
+.legal-title {
+  font-family: var(--font-heading);
+  font-size: var(--h2);
+  color: var(--text-primary);
+  line-height: 1.05;
+  margin-bottom: 8px;
+}
+.legal-meta {
+  font-size: var(--small);
+  color: var(--text-muted);
+  margin-bottom: 48px;
+}
+
+/* Sections */
+.legal-section {
+  margin-bottom: 40px;
+}
+.legal-section h2 {
+  font-family: var(--font-heading);
+  font-size: var(--h3);
+  color: var(--text-primary);
+  line-height: 1.15;
+  margin-bottom: 16px;
+  padding-top: 8px;
+}
+.legal-section p {
+  color: var(--text-secondary);
+  font-weight: 300;
+  margin-bottom: 14px;
+}
+.legal-section ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 14px;
+}
+.legal-section ul li {
+  color: var(--text-secondary);
+  font-weight: 300;
+  padding-left: 20px;
+  position: relative;
+  margin-bottom: 6px;
+}
+.legal-section ul li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* Requisites card */
+.requisites-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 24px 28px;
+  margin-bottom: 14px;
+}
+.requisites-card p {
+  margin-bottom: 6px;
+  color: var(--text-secondary);
+  font-weight: 300;
+  font-size: 15px;
+}
+.requisites-card strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Divider */
+.legal-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 48px 0;
+}
+
+/* ===== FOOTER ===== */
+.legal-footer {
+  text-align: center;
+  padding-bottom: 60px;
+}
+.legal-footer p {
+  font-size: var(--small);
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+.legal-footer a {
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+.legal-footer a:hover { color: var(--accent); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .legal-content { padding: 40px var(--gutter) 60px; }
+  .legal-header-inner { flex-direction: column; gap: 4px; height: auto; padding: 12px 0; }
+  .requisites-card { padding: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== DEMO BANNER ===== -->
+<div class="demo-banner">
+  ⚠️ ДЕМО: шаблон документа для портфолио студии КОДО. Не является официальной политикой конфиденциальности реальной компании.
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="legal-header">
+  <div class="legal-header-inner">
+    <a href="../index.html" class="logo">MAKAROVSKY</a>
+    <a href="../index.html" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+      На главную
+    </a>
+  </div>
+</header>
+
+<!-- ===== CONTENT ===== -->
+<main class="legal-content">
+
+  <h1 class="legal-title">ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ</h1>
+  <p class="legal-meta">Редакция от 15 марта 2026 г. · Барбершоп MAKAROVSKY</p>
+
+  <!-- 1. Оператор -->
+  <section class="legal-section">
+    <h2>1. ОПЕРАТОР ПЕРСОНАЛЬНЫХ ДАННЫХ</h2>
+    <p>Оператором персональных данных является:</p>
+    <div class="requisites-card">
+      <p><strong>Оператор:</strong> ИП Макаровский А.В.</p>
+      <p><strong>ИНН:</strong> 2900000000</p>
+      <p><strong>Адрес:</strong> г. Архангельск, ул. Примерная, 10</p>
+      <p><strong>Email по вопросам ПДн:</strong> info@example.ru</p>
+    </div>
+    <p>Оператор обеспечивает защиту обрабатываемых персональных данных от несанкционированного доступа и разглашения в соответствии с Федеральным законом № 152-ФЗ «О персональных данных».</p>
+  </section>
+
+  <!-- 2. Какие данные -->
+  <section class="legal-section">
+    <h2>2. КАКИЕ ДАННЫЕ МЫ СОБИРАЕМ</h2>
+    <p>При использовании сайта и записи на услуги мы можем собирать следующие категории персональных данных:</p>
+    <p><strong>Данные, предоставляемые вами:</strong></p>
+    <ul>
+      <li>Имя (для обращения и идентификации записи)</li>
+      <li>Номер телефона (для связи и подтверждения записи)</li>
+    </ul>
+    <p><strong>Данные, собираемые автоматически:</strong></p>
+    <ul>
+      <li>IP-адрес</li>
+      <li>Файлы cookie и данные о сессии</li>
+      <li>Тип и версия браузера, операционная система</li>
+      <li>Источник перехода на сайт, дата и время визита</li>
+      <li>Просмотренные страницы и действия на сайте</li>
+    </ul>
+  </section>
+
+  <!-- 3. Цели обработки -->
+  <section class="legal-section">
+    <h2>3. ЦЕЛИ ОБРАБОТКИ</h2>
+    <p>Персональные данные обрабатываются в следующих целях:</p>
+    <ul>
+      <li>Запись на услуги барбершопа и связь с клиентом</li>
+      <li>Улучшение качества обслуживания и работы сайта</li>
+      <li>Статистический анализ посещаемости сайта</li>
+      <li>Исполнение требований законодательства Российской Федерации</li>
+    </ul>
+    <p>Обработка персональных данных осуществляется на основании согласия субъекта персональных данных (п. 1 ч. 1 ст. 6 Федерального закона № 152-ФЗ).</p>
+  </section>
+
+  <!-- 4. Сроки хранения -->
+  <section class="legal-section">
+    <h2>4. СРОКИ ХРАНЕНИЯ ДАННЫХ</h2>
+    <p>Персональные данные хранятся не дольше, чем этого требуют цели обработки, но не более <strong>3 (трёх) лет</strong> с момента их получения.</p>
+    <p>По истечении указанного срока персональные данные уничтожаются или обезличиваются. Субъект персональных данных может потребовать досрочного удаления данных, направив запрос на email оператора.</p>
+  </section>
+
+  <!-- 5. Передача третьим лицам -->
+  <section class="legal-section">
+    <h2>5. ПЕРЕДАЧА ДАННЫХ ТРЕТЬИМ ЛИЦАМ</h2>
+    <p>Оператор не продаёт и не передаёт персональные данные третьим лицам, за исключением случаев, предусмотренных настоящей политикой и законодательством РФ.</p>
+    <p>Автоматически собираемые данные (cookie, IP-адрес, сведения о посещении) могут передаваться:</p>
+    <ul>
+      <li>Яндекс.Метрика (ООО «ЯНДЕКС») — в целях веб-аналитики и повышения удобства сайта</li>
+    </ul>
+    <p>Подробнее об обработке данных сервисом Яндекс.Метрика можно узнать в политике конфиденциальности Яндекса: <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">yandex.ru/legal/confidential</a>.</p>
+    <p>Передача данных возможна также по требованию уполномоченных государственных органов РФ в случаях, установленных действующим законодательством.</p>
+  </section>
+
+  <!-- 6. Права пользователя -->
+  <section class="legal-section">
+    <h2>6. ПРАВА ПОЛЬЗОВАТЕЛЯ</h2>
+    <p>В соответствии с Федеральным законом № 152-ФЗ вы имеете право:</p>
+    <ul>
+      <li>Получить информацию об обработке ваших персональных данных</li>
+      <li>Требовать уточнения, блокирования или уничтожения персональных данных</li>
+      <li>Отозвать согласие на обработку персональных данных</li>
+      <li>Обжаловать действия оператора в Роскомнадзор или в суд</li>
+    </ul>
+    <p>Для реализации своих прав направьте запрос на адрес: <a href="mailto:info@example.ru">info@example.ru</a>. Запрос должен содержать ваши ФИО, контактные данные и суть обращения. Срок ответа — не более 30 дней.</p>
+  </section>
+
+  <!-- 7. Cookie -->
+  <section class="legal-section">
+    <h2>7. ПОЛИТИКА В ОТНОШЕНИИ COOKIE</h2>
+    <p>Сайт использует файлы cookie — небольшие текстовые файлы, сохраняемые на вашем устройстве для обеспечения работоспособности сайта и сбора аналитических данных.</p>
+    <p><strong>Типы используемых cookie:</strong></p>
+    <ul>
+      <li>Необходимые — обеспечивают базовую функциональность (например, запоминание согласия на использование cookie)</li>
+      <li>Аналитические — помогают понять, как пользователи взаимодействуют с сайтом (Яндекс.Метрика)</li>
+    </ul>
+    <p>Вы можете отключить использование cookie в настройках своего браузера. Обратите внимание: отключение cookie может повлиять на функциональность сайта.</p>
+    <p>При первом посещении сайта вам будет предложено принять или отклонить использование аналитических cookie.</p>
+  </section>
+
+  <!-- 8. Контакты -->
+  <section class="legal-section">
+    <h2>8. КОНТАКТЫ ДЛЯ ЗАПРОСОВ</h2>
+    <p>По всем вопросам, связанным с обработкой персональных данных, вы можете обратиться:</p>
+    <div class="requisites-card">
+      <p><strong>Email:</strong> <a href="mailto:info@example.ru">info@example.ru</a></p>
+      <p><strong>Почтовый адрес:</strong> 163000, г. Архангельск, ул. Примерная, 10 — ИП Макаровский А.В.</p>
+      <p><strong>Телефон:</strong> +7 (900) 000-00-00</p>
+    </div>
+  </section>
+
+  <div class="legal-divider"></div>
+
+  <!-- Footer -->
+  <div class="legal-footer">
+    <p>
+      ИП Макаровский А.В. · ИНН: 2900000000 · Архангельск (ДЕМО)<br>
+      <a href="privacy-policy.html">Политика конфиденциальности</a> · <a href="terms.html">Пользовательское соглашение</a><br>
+      © 2025 MAKAROVSKY BEARD &amp; HAIR · Сделано в студии КОДО
+    </p>
+  </div>
+
+</main>
+
+</body>
+</html>

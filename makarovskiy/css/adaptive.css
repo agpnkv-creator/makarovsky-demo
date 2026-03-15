@@ -1,0 +1,31 @@
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1280px) {
+  .masters-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 960px) {
+  .nav-desktop { display: none; }
+  .hamburger { display: flex; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .masters-grid { grid-template-columns: repeat(2, 1fr); }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .gallery-masonry { columns: 2; }
+}
+@media (max-width: 600px) {
+  .masters-grid {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .services-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .locations-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+  .gallery-masonry { columns: 1; }
+  .map-placeholder { height: 250px; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .cookie-inner { flex-direction: column; text-align: center; }
+  .cookie-actions { width: 100%; justify-content: center; }
+}

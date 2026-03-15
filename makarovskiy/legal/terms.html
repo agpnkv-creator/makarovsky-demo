@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пользовательское соглашение — MAKAROVSKY</title>
+  <meta name="description" content="Пользовательское соглашение барбершопа MAKAROVSKY. Демо-документ для портфолио студии КОДО.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ===== DESIGN TOKENS ===== */
+:root {
+  --bg-primary: #0D0D0D;
+  --bg-secondary: #161616;
+  --bg-card: #1C1C1C;
+  --accent: #C9A84C;
+  --accent-hover: #E8C56D;
+  --accent-glow: rgba(201, 168, 76, 0.12);
+  --text-primary: #F0EDE8;
+  --text-secondary: #888580;
+  --text-muted: #555250;
+  --border: rgba(201, 168, 76, 0.15);
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --h2: clamp(36px, 5vw, 56px);
+  --h3: clamp(20px, 2.5vw, 28px);
+  --body: 16px;
+  --small: 13px;
+  --container: 860px;
+  --gutter: clamp(20px, 5vw, 80px);
+  --radius: 4px;
+  --radius-card: 8px;
+  --transition: 0.3s ease;
+}
+
+/* ===== RESET ===== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  font-size: var(--body);
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--accent-hover); }
+
+/* ===== DEMO BANNER ===== */
+.demo-banner {
+  background: var(--accent);
+  color: var(--bg-primary);
+  text-align: center;
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+/* ===== HEADER BAR ===== */
+.legal-header {
+  background: rgba(13, 13, 13, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 var(--gutter);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.legal-header-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  letter-spacing: 4px;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+.back-link {
+  font-size: var(--small);
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.back-link:hover { color: var(--text-primary); text-decoration: none; }
+.back-link svg {
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+  margin-right: 6px;
+  stroke: currentColor;
+}
+
+/* ===== CONTENT ===== */
+.legal-content {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 60px var(--gutter) 100px;
+}
+.legal-title {
+  font-family: var(--font-heading);
+  font-size: var(--h2);
+  color: var(--text-primary);
+  line-height: 1.05;
+  margin-bottom: 8px;
+}
+.legal-meta {
+  font-size: var(--small);
+  color: var(--text-muted);
+  margin-bottom: 48px;
+}
+
+/* Sections */
+.legal-section {
+  margin-bottom: 40px;
+}
+.legal-section h2 {
+  font-family: var(--font-heading);
+  font-size: var(--h3);
+  color: var(--text-primary);
+  line-height: 1.15;
+  margin-bottom: 16px;
+  padding-top: 8px;
+}
+.legal-section p {
+  color: var(--text-secondary);
+  font-weight: 300;
+  margin-bottom: 14px;
+}
+.legal-section ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 14px;
+}
+.legal-section ul li {
+  color: var(--text-secondary);
+  font-weight: 300;
+  padding-left: 20px;
+  position: relative;
+  margin-bottom: 6px;
+}
+.legal-section ul li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* Requisites card */
+.requisites-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 24px 28px;
+  margin-bottom: 14px;
+}
+.requisites-card p {
+  margin-bottom: 6px;
+  color: var(--text-secondary);
+  font-weight: 300;
+  font-size: 15px;
+}
+.requisites-card strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Divider */
+.legal-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 48px 0;
+}
+
+/* ===== FOOTER ===== */
+.legal-footer {
+  text-align: center;
+  padding-bottom: 60px;
+}
+.legal-footer p {
+  font-size: var(--small);
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+.legal-footer a {
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+.legal-footer a:hover { color: var(--accent); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .legal-content { padding: 40px var(--gutter) 60px; }
+  .legal-header-inner { flex-direction: column; gap: 4px; height: auto; padding: 12px 0; }
+  .requisites-card { padding: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== DEMO BANNER ===== -->
+<div class="demo-banner">
+  ⚠️ ДЕМО: шаблон документа для портфолио студии КОДО. Не является официальным пользовательским соглашением реальной компании.
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="legal-header">
+  <div class="legal-header-inner">
+    <a href="../index.html" class="logo">MAKAROVSKY</a>
+    <a href="../index.html" class="back-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+      На главную
+    </a>
+  </div>
+</header>
+
+<!-- ===== CONTENT ===== -->
+<main class="legal-content">
+
+  <h1 class="legal-title">ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ</h1>
+  <p class="legal-meta">Редакция от 15 марта 2026 г. · Барбершоп MAKAROVSKY</p>
+
+  <!-- 1. Общие положения -->
+  <section class="legal-section">
+    <h2>1. ОБЩИЕ ПОЛОЖЕНИЯ</h2>
+    <p>Настоящее Пользовательское соглашение (далее — «Соглашение») регулирует отношения между ИП Макаровский А.В. (далее — «Администрация сайта») и физическим лицом (далее — «Пользователь»), использующим сайт барбершопа MAKAROVSKY (далее — «Сайт»).</p>
+    <div class="requisites-card">
+      <p><strong>Администрация сайта:</strong> ИП Макаровский А.В.</p>
+      <p><strong>ИНН:</strong> 2900000000</p>
+      <p><strong>Адрес:</strong> г. Архангельск, ул. Примерная, 10</p>
+      <p><strong>Email:</strong> info@example.ru</p>
+    </div>
+    <p>Использование Сайта означает безоговорочное согласие Пользователя с условиями настоящего Соглашения. Если вы не согласны с каким-либо из условий, пожалуйста, прекратите использование Сайта.</p>
+  </section>
+
+  <!-- 2. Предмет соглашения -->
+  <section class="legal-section">
+    <h2>2. ПРЕДМЕТ СОГЛАШЕНИЯ</h2>
+    <p>Администрация сайта предоставляет Пользователю доступ к информационным материалам о барбершопе MAKAROVSKY, включая:</p>
+    <ul>
+      <li>Описание услуг и их стоимость</li>
+      <li>Информация о мастерах и филиалах</li>
+      <li>Форма онлайн-записи на услуги</li>
+      <li>Галерея работ и отзывы клиентов</li>
+      <li>Контактная информация и режим работы</li>
+    </ul>
+    <p>Информация на сайте носит справочный характер и не является публичной офертой в соответствии со ст. 437 Гражданского кодекса РФ.</p>
+  </section>
+
+  <!-- 3. Права и обязанности сторон -->
+  <section class="legal-section">
+    <h2>3. ПРАВА И ОБЯЗАННОСТИ ПОЛЬЗОВАТЕЛЯ</h2>
+    <p><strong>Пользователь имеет право:</strong></p>
+    <ul>
+      <li>Свободно просматривать содержимое Сайта</li>
+      <li>Использовать форму записи для бронирования услуг</li>
+      <li>Обращаться к Администрации с вопросами и предложениями</li>
+      <li>Требовать удаления своих персональных данных</li>
+    </ul>
+    <p><strong>Пользователь обязуется:</strong></p>
+    <ul>
+      <li>Предоставлять достоверные данные при заполнении форм</li>
+      <li>Не использовать Сайт для целей, противоречащих законодательству РФ</li>
+      <li>Не пытаться получить несанкционированный доступ к ресурсам Сайта</li>
+      <li>Не копировать и не распространять материалы Сайта без согласия Администрации</li>
+      <li>Не нарушать работоспособность Сайта</li>
+    </ul>
+  </section>
+
+  <!-- 4. Права и обязанности администрации -->
+  <section class="legal-section">
+    <h2>4. ПРАВА И ОБЯЗАННОСТИ АДМИНИСТРАЦИИ</h2>
+    <p><strong>Администрация имеет право:</strong></p>
+    <ul>
+      <li>Изменять содержимое Сайта, его структуру и дизайн без предварительного уведомления</li>
+      <li>Ограничивать доступ к Сайту для проведения технических работ</li>
+      <li>Изменять условия настоящего Соглашения в одностороннем порядке</li>
+      <li>Отклонить заявку на запись без объяснения причин</li>
+    </ul>
+    <p><strong>Администрация обязуется:</strong></p>
+    <ul>
+      <li>Обеспечивать работоспособность Сайта, за исключением случаев технических сбоев</li>
+      <li>Защищать персональные данные Пользователя в соответствии с Федеральным законом № 152-ФЗ</li>
+      <li>Рассматривать обращения Пользователей в разумные сроки</li>
+    </ul>
+  </section>
+
+  <!-- 5. Онлайн-запись -->
+  <section class="legal-section">
+    <h2>5. ОНЛАЙН-ЗАПИСЬ НА УСЛУГИ</h2>
+    <p>Запись через форму на Сайте является предварительной и не считается заключённым договором об оказании услуг. Подтверждение записи осуществляется Администрацией посредством телефонного звонка или сообщения.</p>
+    <p>Администрация оставляет за собой право перенести или отменить запись в случае непредвиденных обстоятельств, уведомив об этом Пользователя.</p>
+    <p>Актуальные цены на услуги уточняйте у администратора. Цены на сайте могут отличаться от фактических и обновляются с задержкой.</p>
+  </section>
+
+  <!-- 6. Интеллектуальная собственность -->
+  <section class="legal-section">
+    <h2>6. ИНТЕЛЛЕКТУАЛЬНАЯ СОБСТВЕННОСТЬ</h2>
+    <p>Все материалы, размещённые на Сайте — тексты, графика, логотипы, фотографии, элементы дизайна — являются объектами интеллектуальной собственности Администрации или используются на основании соответствующих лицензий.</p>
+    <p>Копирование, распространение или иное использование материалов Сайта без письменного разрешения Администрации запрещено и влечёт ответственность в соответствии с законодательством РФ.</p>
+  </section>
+
+  <!-- 7. Ограничение ответственности -->
+  <section class="legal-section">
+    <h2>7. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ</h2>
+    <p>Администрация не несёт ответственности за:</p>
+    <ul>
+      <li>Временную недоступность Сайта по техническим причинам</li>
+      <li>Содержание ресурсов третьих лиц, ссылки на которые могут присутствовать на Сайте</li>
+      <li>Убытки, возникшие в результате использования или невозможности использования Сайта</li>
+      <li>Качество интернет-соединения Пользователя</li>
+    </ul>
+    <p>Сайт предоставляется «как есть» (as is). Администрация не гарантирует бесперебойную работу Сайта и не даёт гарантий его пригодности для каких-либо конкретных целей.</p>
+  </section>
+
+  <!-- 8. Конфиденциальность -->
+  <section class="legal-section">
+    <h2>8. КОНФИДЕНЦИАЛЬНОСТЬ</h2>
+    <p>Обработка персональных данных Пользователя осуществляется в соответствии с <a href="privacy-policy.html">Политикой конфиденциальности</a>, которая является неотъемлемой частью настоящего Соглашения.</p>
+    <p>Отправляя данные через форму на Сайте, Пользователь даёт согласие на обработку своих персональных данных в порядке и на условиях, описанных в Политике конфиденциальности.</p>
+  </section>
+
+  <!-- 9. Заключительные положения -->
+  <section class="legal-section">
+    <h2>9. ЗАКЛЮЧИТЕЛЬНЫЕ ПОЛОЖЕНИЯ</h2>
+    <p>Настоящее Соглашение вступает в силу с момента начала использования Сайта Пользователем и действует бессрочно.</p>
+    <p>Администрация вправе в любое время изменять условия Соглашения без специального уведомления. Новая редакция вступает в силу с момента её размещения на Сайте. Продолжение использования Сайта после изменения условий считается согласием с новой редакцией.</p>
+    <p>Все споры, возникающие из настоящего Соглашения, разрешаются путём переговоров. При невозможности достижения согласия спор передаётся на рассмотрение в суд по месту нахождения Администрации в соответствии с законодательством РФ.</p>
+    <p>Если какое-либо положение настоящего Соглашения будет признано недействительным, это не влияет на действительность остальных положений.</p>
+  </section>
+
+  <!-- 10. Контакты -->
+  <section class="legal-section">
+    <h2>10. КОНТАКТЫ</h2>
+    <p>По всем вопросам, связанным с использованием Сайта и настоящим Соглашением:</p>
+    <div class="requisites-card">
+      <p><strong>Email:</strong> <a href="mailto:info@example.ru">info@example.ru</a></p>
+      <p><strong>Почтовый адрес:</strong> 163000, г. Архангельск, ул. Примерная, 10 — ИП Макаровский А.В.</p>
+      <p><strong>Телефон:</strong> +7 (900) 000-00-00</p>
+    </div>
+  </section>
+
+  <div class="legal-divider"></div>
+
+  <!-- Footer -->
+  <div class="legal-footer">
+    <p>
+      ИП Макаровский А.В. · ИНН: 2900000000 · Архангельск (ДЕМО)<br>
+      <a href="privacy-policy.html">Политика конфиденциальности</a> · <a href="terms.html">Пользовательское соглашение</a><br>
+      © 2025 MAKAROVSKY BEARD &amp; HAIR · Сделано в студии КОДО
+    </p>
+  </div>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+/* ===== SCROLL ANIMATIONS ===== */
+.anim { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.anim.animate-in { opacity: 1; transform: translateY(0); }
+
+/* ===== HERO SCROLL INDICATOR ===== */
+.hero-scroll-indicator {
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+@keyframes scrollBounce {
+  0%,100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ===== HOVER EFFECTS ===== */
+.master-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.master-card:hover .master-photo { filter: grayscale(0%); }
+.service-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+
+/* Gallery hover effects */
+.gallery-item { transition: opacity 0.4s ease, transform 0.4s ease; }
+.gallery-placeholder { transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.gallery-item:hover .gallery-placeholder { transform: scale(1.05); }
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-overlay span {
+  transform: translateY(8px);
+  transition: transform 0.4s ease;
+}
+.gallery-item:hover .gallery-overlay span { transform: translateY(0); }
+
+/* ===== LETTER REVEAL ===== */
+.hero-title .letter {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(-6px);
+  animation: letterIn 0.4s ease forwards;
+}
+@keyframes letterIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+  .anim { opacity: 1; transform: none; transition: none; }
+  .hero-scroll-indicator { animation: none !important; }
+  .hero-title .letter {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
